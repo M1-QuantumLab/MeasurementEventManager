@@ -241,6 +241,7 @@ def main() -> None:
 
 	spinner_kwargs = {
 		"title": "Server active",
+		"spinner": "classic",
 		"bar": False,
 		"enrich_print": False,
 		"monitor": False,
